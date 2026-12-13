@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "before": {
+    "desktop_projects": 3,
+    "server_projects": 3,
+    "root_links": 4,
+    "desktop_assignments": 5,
+    "projectless_ids": 1
+  },
+  "after": {
+    "desktop_projects": 1,
+    "server_projects": 1,
+    "root_links": 1,
+    "desktop_assignments": 1,
+    "projectless_ids": 5
+  },
+  "removed": {
+    "desktop_project_ids": 2,
+    "server_project_ids": 2,
+    "root_links": 3,
+    "desktop_assignments": 4,
+    "assignments_now_projectless": 4,
+    "assignments_without_row_in_either_snapshot": 1
+  },
+  "transitions": {
+    "unchanged": 1,
+    "reassigned": 0,
+    "detached": 3,
+    "missing_row": 0,
+    "now_ineligible": 0,
+    "ambiguous": 0
+  },
+  "detached_evidence": {
+    "original_server_project_absent": 3,
+    "server_link_cleared": 2,
+    "explicitly_projectless": 3,
+    "cwd_changed": 0,
+    "history_present_after": 3
+  },
+  "evidence": {
+    "logs": {
+      "files_read": 1,
+      "errors": 0,
+      "conversation_404s": 3,
+      "distinct_cloud_projects": 2,
+      "first_404_utc": "2000-01-01T00:00:01Z",
+      "last_404_utc": "2000-01-01T00:00:03Z"
+    },
+    "provisioning": {
+      "files_read": 3,
+      "errors": 0,
+      "retired_records": 3,
+      "distinct_retired_local_projects": 2,
+      "distinct_retired_cloud_projects": 2
+    },
+    "matched_retired_cloud_projects": 2,
+    "removed_with_retired_record": 2,
+    "removed_with_retired_record_and_list_404": 2,
+    "interpretation": "Overlap alone cannot establish causation or confirm cloud deletion."
+  }
+}
